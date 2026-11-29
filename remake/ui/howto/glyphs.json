@@ -1,0 +1,347 @@
+{
+ "kb": {
+  "aim": [
+   128,
+   128
+  ],
+  "aim_recenter": [
+   128,
+   128
+  ],
+  "block": [
+   128,
+   128
+  ],
+  "callout_1": [
+   128,
+   128
+  ],
+  "callout_2": [
+   128,
+   128
+  ],
+  "callout_3": [
+   128,
+   128
+  ],
+  "callout_4": [
+   128,
+   128
+  ],
+  "callout_5": [
+   128,
+   128
+  ],
+  "callout_6": [
+   128,
+   128
+  ],
+  "callout_7": [
+   128,
+   128
+  ],
+  "camera_toggle": [
+   128,
+   128
+  ],
+  "camera_zoom": [
+   128,
+   128
+  ],
+  "chat_toggle": [
+   128,
+   128
+  ],
+  "contact": [
+   128,
+   128
+  ],
+  "dive": [
+   128,
+   128
+  ],
+  "free_mouse": [
+   128,
+   128
+  ],
+  "jump": [
+   128,
+   128
+  ],
+  "move": [
+   128,
+   128
+  ],
+  "move_back": [
+   128,
+   128
+  ],
+  "move_forward": [
+   128,
+   128
+  ],
+  "move_left": [
+   128,
+   128
+  ],
+  "move_right": [
+   128,
+   128
+  ],
+  "serve": [
+   128,
+   128
+  ],
+  "set": [
+   128,
+   128
+  ],
+  "sprint": [
+   128,
+   128
+  ],
+  "stats": [
+   128,
+   128
+  ],
+  "strafe": [
+   128,
+   128
+  ]
+ },
+ "kb_name": {
+  "aim": "mouse",
+  "aim_recenter": "q",
+  "block": "rmb",
+  "callout_1": "1",
+  "callout_2": "2",
+  "callout_3": "3",
+  "callout_4": "4",
+  "callout_5": "5",
+  "callout_6": "6",
+  "callout_7": "7",
+  "camera_toggle": "c",
+  "camera_zoom": "v",
+  "chat_toggle": "t",
+  "contact": "lmb",
+  "dive": "rmb",
+  "free_mouse": "m",
+  "jump": "space",
+  "move": "w a s d",
+  "move_back": "s",
+  "move_forward": "w",
+  "move_left": "a",
+  "move_right": "d",
+  "serve": "r",
+  "set": "e",
+  "sprint": "ctrl",
+  "stats": "tab",
+  "strafe": "shift"
+ },
+ "pad": {
+  "aim": [
+   128,
+   128
+  ],
+  "aim_recenter": [
+   128,
+   128
+  ],
+  "block": [
+   128,
+   128
+  ],
+  "callout_1": [
+   128,
+   128
+  ],
+  "callout_2": [
+   128,
+   128
+  ],
+  "callout_3": [
+   128,
+   128
+  ],
+  "callout_4": [
+   128,
+   128
+  ],
+  "camera_toggle": [
+   128,
+   128
+  ],
+  "camera_zoom": [
+   128,
+   128
+  ],
+  "contact": [
+   128,
+   128
+  ],
+  "dive": [
+   128,
+   128
+  ],
+  "jump": [
+   128,
+   128
+  ],
+  "move": [
+   128,
+   128
+  ],
+  "move_back": [
+   128,
+   128
+  ],
+  "move_forward": [
+   128,
+   128
+  ],
+  "move_left": [
+   128,
+   128
+  ],
+  "move_right": [
+   128,
+   128
+  ],
+  "serve": [
+   128,
+   128
+  ],
+  "set": [
+   128,
+   128
+  ],
+  "sprint": [
+   128,
+   128
+  ],
+  "stats": [
+   128,
+   128
+  ],
+  "strafe": [
+   128,
+   128
+  ]
+ },
+ "pad_name": {
+  "aim": "right stick",
+  "aim_recenter": "RB",
+  "block": "B / circle",
+  "callout_1": "dpad up",
+  "callout_2": "dpad right",
+  "callout_3": "dpad down",
+  "callout_4": "dpad left",
+  "callout_5": "",
+  "callout_6": "",
+  "callout_7": "",
+  "camera_toggle": "R3",
+  "camera_zoom": "L3",
+  "chat_toggle": "",
+  "contact": "RT",
+  "dive": "B / circle",
+  "free_mouse": "",
+  "jump": "A / cross",
+  "move": "left stick",
+  "move_back": "L-stick y +",
+  "move_forward": "L-stick y -",
+  "move_left": "L-stick x -",
+  "move_right": "L-stick x +",
+  "serve": "Y / triangle",
+  "set": "X / square",
+  "sprint": "LB",
+  "stats": "select",
+  "strafe": "LT"
+ },
+ "rows": [
+  [
+   "action",
+   "keyboard",
+   "controller"
+  ],
+  [
+   "move",
+   "{kb:move_forward}{kb:move_left}{kb:move_back}{kb:move_right}",
+   "{pad:move}"
+  ],
+  [
+   "aim",
+   "{kb:aim}",
+   "{pad:aim}"
+  ],
+  [
+   "jump",
+   "{kb:jump}",
+   "{pad:jump}"
+  ],
+  [
+   "hit / receive",
+   "{kb:contact}",
+   "{pad:contact}"
+  ],
+  [
+   "set",
+   "{kb:set}",
+   "{pad:set}"
+  ],
+  [
+   "dive",
+   "{kb:dive}",
+   "{pad:dive}"
+  ],
+  [
+   "block",
+   "{kb:block}",
+   "{pad:block}"
+  ],
+  [
+   "spawn ball (freeplay)",
+   "{kb:serve}",
+   "{pad:serve}"
+  ],
+  [
+   "sprint",
+   "{kb:sprint}",
+   "{pad:sprint}"
+  ],
+  [
+   "strafe",
+   "{kb:strafe}",
+   "{pad:strafe}"
+  ],
+  [
+   "aim assist / recenter",
+   "{kb:aim_recenter}",
+   "{pad:aim_recenter}"
+  ],
+  [
+   "cycle camera",
+   "{kb:camera_toggle}",
+   "{pad:camera_toggle}"
+  ],
+  [
+   "zoom",
+   "{kb:camera_zoom}",
+   "{pad:camera_zoom}"
+  ],
+  [
+   "scoreboard",
+   "{kb:stats}",
+   "{pad:stats}"
+  ],
+  [
+   "chat",
+   "{kb:chat_toggle}",
+   ""
+  ],
+  [
+   "free mouse",
+   "{kb:free_mouse}",
+   ""
+  ]
+ ]
+}
